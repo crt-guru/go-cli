@@ -1,0 +1,6 @@
+certguru
+certguru-*
+*.exe
+*.test
+.env
+bin/
